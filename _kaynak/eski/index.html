@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yenipil — Enerji Depolamanın Dergisi</title>
+<meta name="description" content="Lityum-iyon kimyalardan elektrikli araç bataryalarına, ev depolamasından pil güvenliğine kadar enerji depolamanın her katmanını inceleyen bağımsız teknik yayın." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23100F0D'/%3E%3Cpath d='M4 18 L12 18 L15 8 L19 24 L22 14 L28 14' fill='none' stroke='%23C9501F' stroke-width='2.4' stroke-linjoin='round' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..620;1,9..144,380..560&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ===================== MASTHEAD ===================== -->
+<header class="masthead">
+  <div class="wrap masthead__bar">
+    <a class="brand" href="index.html" aria-label="Yenipil ana sayfa">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="3" stroke="currentColor" stroke-opacity=".3"/>
+        <path d="M4 18 L12 18 L15 8 L19 24 L22 14 L28 14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand__name">yeni<b>pil</b></span>
+    </a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="index.html" aria-current="page">Ana Sayfa</a>
+      <a href="rehberler.html">Rehberler</a>
+      <a href="rehberler.html#ev">Elektrikli Araç</a>
+      <a href="sozluk.html">Sözlük</a>
+      <a href="hakkinda.html">Hakkında</a>
+    </nav>
+    <div class="nav-right">
+      <a href="#bulten" class="btn btn--charge">Bültene Katıl</a>
+      <button class="burger" aria-label="Menü" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== TICKER ===================== -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span class="ticker__item">Li-ion nominal gerilim <b>3,6–3,7 V</b></span>
+    <span class="ticker__item">LiFePO₄ çevrim ömrü <b>4.000+</b></span>
+    <span class="ticker__item">Termal kaçış eşiği <b>~150 °C</b></span>
+    <span class="ticker__item">EV hızlı şarj <b>10→80% / 18 dk</b></span>
+    <span class="ticker__item">Katı hâl bataryada yoğunluk <b>>400 Wh/kg</b></span>
+    <span class="ticker__item">Li-ion nominal gerilim <b>3,6–3,7 V</b></span>
+    <span class="ticker__item">LiFePO₄ çevrim ömrü <b>4.000+</b></span>
+    <span class="ticker__item">Termal kaçış eşiği <b>~150 °C</b></span>
+    <span class="ticker__item">EV hızlı şarj <b>10→80% / 18 dk</b></span>
+    <span class="ticker__item">Katı hâl bataryada yoğunluk <b>>400 Wh/kg</b></span>
+  </div>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="section hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <div class="hero__meta reveal">
+          <span class="kicker">Sayı 01 — Aralık 2026</span>
+          <span class="charge-meter"><span>DOSYA</span>
+            <span class="charge-meter__track"><span class="charge-meter__fill" style="--pct:82%"></span></span>
+          </span>
+        </div>
+        <h1 class="display hero__title reveal" data-d="1">
+          <span class="ln">Enerji,</span>
+          <span class="ln">bir <span class="italic charge-text">hücrenin</span></span>
+          <span class="ln">içinde başlar.</span>
+        </h1>
+        <p class="lead reveal" data-d="2">
+          Telefonundaki çekirdekten elektrikli aracının 400 kilogramlık paketine kadar
+          aynı elektrokimya çalışır. Yenipil, bu kimyayı anlaşılır ve dürüst biçimde anlatan
+          bağımsız bir yayın — reklam broşürü değil.
+        </p>
+        <div class="reveal" data-d="3" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:6px">
+          <a href="makale/ev-batarya-omru.html" class="btn btn--charge">Kapak dosyasını oku <span class="arr">→</span></a>
+          <a href="rehberler.html" class="btn">Tüm rehberler <span class="arr">→</span></a>
+        </div>
+      </div>
+
+      <aside class="hero__aside reveal" data-d="2">
+        <div class="hero__figure">
+          <!-- Elle çizilmiş teknik hücre kesiti -->
+          <svg viewBox="0 0 440 560" role="img" aria-label="Lityum-iyon hücre kesiti">
+            <defs>
+              <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+                <circle cx="1.4" cy="1.4" r="1.4" fill="#1C1813" fill-opacity=".07"/>
+              </pattern>
+              <linearGradient id="soc" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stop-color="#C9501F" stop-opacity=".30"/>
+                <stop offset="1" stop-color="#C9501F" stop-opacity=".02"/>
+              </linearGradient>
+            </defs>
+            <rect width="440" height="560" fill="url(#dots)"/>
+
+            <!-- voltaj eğrisi (üst) -->
+            <g transform="translate(40,54)" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="0" y1="70" x2="360" y2="70" stroke="#1C1813" stroke-opacity=".14"/>
+              <path d="M0 64 C70 60 90 40 150 34 C220 27 250 22 300 18 L360 14"
+                    fill="none" stroke="#C9501F" stroke-width="2.2"/>
+              <path d="M0 64 C70 60 90 40 150 34 C220 27 250 22 300 18 L360 14 L360 70 L0 70 Z"
+                    fill="url(#soc)" stroke="none"/>
+              <text x="0" y="-8" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="2" fill="#6E6453">ŞARJ EĞRİSİ · 0 → 100%</text>
+            </g>
+
+            <!-- hücre gövdesi -->
+            <g transform="translate(150,150)">
+              <!-- + terminal -->
+              <rect x="42" y="-18" width="56" height="18" rx="3" fill="#E5DBC6" stroke="#9B5A35" stroke-width="1.6"/>
+              <rect x="42" y="-18" width="56" height="18" rx="3" fill="none" stroke="#9B5A35" stroke-opacity=".4"/>
+              <!-- can -->
+              <rect x="0" y="0" width="140" height="330" rx="16" fill="#ECE3D1" stroke="#1C1813" stroke-opacity=".4" stroke-width="1.6"/>
+              <!-- SOC dolum -->
+              <clipPath id="canClip"><rect x="3" y="3" width="134" height="324" rx="13"/></clipPath>
+              <g clip-path="url(#canClip)">
+                <rect x="3" y="80" width="134" height="250" fill="#C9501F" fill-opacity=".06"/>
+                <!-- sarılı katmanlar (jelly-roll) -->
+                <g stroke-linecap="round">
+                  <line x1="20" y1="16" x2="20" y2="314" stroke="#9B5A35" stroke-opacity=".55" stroke-width="2"/>
+                  <line x1="30" y1="16" x2="30" y2="314" stroke="#1C1813" stroke-opacity=".22"/>
+                  <line x1="40" y1="16" x2="40" y2="314" stroke="#1C1813" stroke-opacity=".5" stroke-width="2"/>
+                  <line x1="50" y1="16" x2="50" y2="314" stroke="#1C1813" stroke-opacity=".22"/>
+                  <line x1="60" y1="16" x2="60" y2="314" stroke="#9B5A35" stroke-opacity=".55" stroke-width="2"/>
+                  <line x1="70" y1="16" x2="70" y2="314" stroke="#1C1813" stroke-opacity=".22"/>
+                  <line x1="80" y1="16" x2="80" y2="314" stroke="#1C1813" stroke-opacity=".5" stroke-width="2"/>
+                  <line x1="90" y1="16" x2="90" y2="314" stroke="#1C1813" stroke-opacity=".22"/>
+                  <line x1="100" y1="16" x2="100" y2="314" stroke="#9B5A35" stroke-opacity=".55" stroke-width="2"/>
+                  <line x1="110" y1="16" x2="110" y2="314" stroke="#1C1813" stroke-opacity=".22"/>
+                  <line x1="120" y1="16" x2="120" y2="314" stroke="#1C1813" stroke-opacity=".5" stroke-width="2"/>
+                </g>
+              </g>
+            </g>
+
+            <!-- açıklama çizgileri -->
+            <g font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5" fill="#6E6453">
+              <line x1="150" y1="138" x2="90" y2="138" stroke="#9B5A35" stroke-opacity=".6"/>
+              <text x="40" y="128">+ KUTUP</text>
+              <text x="40" y="142" fill="#8A8069">Al akım toplayıcı</text>
+
+              <line x1="210" y1="300" x2="210" y2="360" stroke="#1C1813" stroke-opacity=".3"/>
+              <line x1="210" y1="360" x2="300" y2="360" stroke="#1C1813" stroke-opacity=".3"/>
+              <text x="306" y="357">KATOT</text>
+              <text x="306" y="371" fill="#8A8069">NMC / LFP</text>
+
+              <line x1="180" y1="420" x2="110" y2="420" stroke="#C9501F" stroke-opacity=".6"/>
+              <text x="24" y="416" fill="#C9501F">ANOT</text>
+              <text x="24" y="430" fill="#8A8069">grafit</text>
+
+              <text x="300" y="470" fill="#C9501F" font-size="22" letter-spacing="0" font-family="Fraunces, serif">3,7 V</text>
+              <text x="300" y="488" fill="#8A8069" font-size="10">NOMİNAL</text>
+            </g>
+          </svg>
+        </div>
+        <div class="fig-cap">
+          <span>Şekil 01 — Silindirik hücre kesiti</span>
+          <span>18650 · Li-ion</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KATEGORİLER ===================== -->
+<section class="section pad">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-head__t">
+        <span class="kicker">Bölümler</span>
+        <h2 class="h2" style="margin-top:14px">Enerjinin altı katmanı</h2>
+      </div>
+      <p class="dim" style="max-width:34ch;font-size:.95rem">Her bölüm, konuyu sıfırdan kuran bir giriş ile başlar; üzerine derin teknik dosyalar biner.</p>
+    </div>
+
+    <div class="cats reveal" data-d="1">
+      <a class="cat" href="rehberler.html#kimya">
+        <svg class="cat__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5l-4.5 9a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 8V3"/><path d="M7.5 15h9"/></svg>
+        <span class="cat__count">14 yazı</span>
+        <h3 class="cat__n">Kimyalar</h3>
+        <p class="cat__d">Li-ion, LiFePO₄, NMC, LTO, katı hâl ve sodyum-iyon. Hangisi nerede, neden?</p>
+      </a>
+      <a class="cat" href="rehberler.html#ev" id="ev">
+        <svg class="cat__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l2-5a2 2 0 0 1 1.9-1.3h10.2A2 2 0 0 1 19 8l2 5"/><path d="M3 13h18v4a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H6v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><circle cx="7" cy="15.5" r="0"/></svg>
+        <span class="cat__count">11 yazı</span>
+        <h3 class="cat__n">Elektrikli Araç</h3>
+        <p class="cat__d">Paket mimarisi, BMS, menzil, soğutma ve şarj stratejileri — rakamlarla.</p>
+      </a>
+      <a class="cat" href="rehberler.html#depolama">
+        <svg class="cat__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><circle cx="12" cy="14" r="2.3"/><path d="M12 9v1M12 18v1"/></svg>
+        <span class="cat__count">9 yazı</span>
+        <h3 class="cat__n">Ev & Güneş Depolama</h3>
+        <p class="cat__d">Duvar bataryaları, hibrit invertörler, kendi güneşini saklamanın matematiği.</p>
+      </a>
+      <a class="cat" href="rehberler.html#tasinabilir">
+        <svg class="cat__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M10 6h4"/><path d="M12 10l-2 4h4l-2 4"/></svg>
+        <span class="cat__count">8 yazı</span>
+        <h3 class="cat__n">Taşınabilir Güç</h3>
+        <p class="cat__d">Powerbank, taşınabilir istasyon, mAh yalanları ve gerçek kapasite.</p>
+      </a>
+      <a class="cat" href="rehberler.html#guvenlik">
+        <svg class="cat__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M12 8v4M12 15v.5"/></svg>
+        <span class="cat__count">10 yazı</span>
+        <h3 class="cat__n">Bakım & Güvenlik</h3>
+        <p class="cat__d">Şişme, termal kaçış, doğru şarj alışkanlıkları ve uçakta ne yapılır.</p>
+      </a>
+      <a class="cat" href="sozluk.html">
+        <svg class="cat__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3"/><path d="M8 7.5h8M8 11h6"/></svg>
+        <span class="cat__count">120+ terim</span>
+        <h3 class="cat__n">Sözlük</h3>
+        <p class="cat__d">C-oranından SoH'a, ansiklopedik ama anlaşılır terim arşivi.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ÖNE ÇIKAN ===================== -->
+<section class="section ctx-paper pad">
+  <div class="wrap">
+    <div class="eyebrow-row reveal">
+      <span>Kapak Dosyası</span>
+      <span>Okuma süresi — 14 dk</span>
+    </div>
+    <div class="feature reveal" data-d="1" style="margin-top:clamp(28px,4vw,56px)">
+      <div>
+        <span class="card__cat">Elektrikli Araç</span>
+        <h2 class="feature__title serif">Bir EV bataryası gerçekte ne zaman “ölür”?</h2>
+        <p class="lead" style="color:var(--fg)">Üreticiler 8 yıl / 160.000 km garanti verir. Ama kapasite kaybı doğrusal değildir; gerçek düşman ısı, yüksek şarj durumunda beklemek ve hızlı şarjın sıklığıdır. Laboratuvar verisini günlük kullanıma çeviriyoruz.</p>
+        <ul class="prose" style="margin-top:22px;max-width:none">
+          <li class="dim" style="font-family:var(--mono);font-size:.78rem;letter-spacing:.06em">— İlk %5 kayıp neden ilk aylarda olur</li>
+          <li class="dim" style="font-family:var(--mono);font-size:.78rem;letter-spacing:.06em">— %20–80 kuralı gerçekten işe yarıyor mu</li>
+          <li class="dim" style="font-family:var(--mono);font-size:.78rem;letter-spacing:.06em">— İkinci el alırken SoH nasıl okunur</li>
+        </ul>
+        <a href="makale/ev-batarya-omru.html" class="btn" style="margin-top:28px">Dosyayı aç <span class="arr">→</span></a>
+      </div>
+      <div class="feature__media">
+        <!-- kapasite kaybı grafiği -->
+        <svg viewBox="0 0 520 420" role="img" aria-label="Kapasite kaybı grafiği">
+          <g transform="translate(60,40)">
+            <!-- ızgara -->
+            <g stroke="#1C1813" stroke-opacity=".10">
+              <line x1="0" y1="0" x2="0" y2="300"/><line x1="0" y1="300" x2="410" y2="300"/>
+              <line x1="0" y1="75" x2="410" y2="75"/><line x1="0" y1="150" x2="410" y2="150"/><line x1="0" y1="225" x2="410" y2="225"/>
+            </g>
+            <!-- %100 referans -->
+            <line x1="0" y1="0" x2="410" y2="0" stroke="#1C1813" stroke-opacity=".3" stroke-dasharray="3 5"/>
+            <!-- eğri: hızlı ilk düşüş sonra yavaş -->
+            <path d="M0 0 C40 34 70 48 120 58 C200 74 300 96 410 128" fill="none" stroke="#9B5A35" stroke-width="3" stroke-linecap="round"/>
+            <!-- %80 eşik -->
+            <line x1="0" y1="112" x2="410" y2="112" stroke="#8A7E58" stroke-width="1.4" stroke-dasharray="6 6"/>
+            <circle cx="410" cy="128" r="5" fill="#9B5A35"/>
+            <!-- etiketler -->
+            <g font-family="JetBrains Mono, monospace" font-size="11" fill="#5A564C" letter-spacing="1">
+              <text x="-42" y="4">100%</text>
+              <text x="-36" y="116">80%</text>
+              <text x="0" y="320">0</text>
+              <text x="180" y="320">8 yıl</text>
+              <text x="372" y="320">15 yıl</text>
+              <text x="250" y="104" fill="#8A7E58">garanti eşiği</text>
+            </g>
+          </g>
+          <text x="40" y="400" font-family="JetBrains Mono, monospace" font-size="10" fill="#5A564C" letter-spacing="2">KAYNAK: TOPLU SAHA VERİSİ, N≈6.300 ARAÇ</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SON REHBERLER ===================== -->
+<section class="section pad">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-head__t">
+        <span class="kicker">Son eklenenler</span>
+        <h2 class="h2" style="margin-top:14px">Masadaki dosyalar</h2>
+      </div>
+      <a href="rehberler.html" class="btn">Arşiv <span class="arr">→</span></a>
+    </div>
+  </div>
+  <div class="wrap reveal" data-d="1">
+    <div class="rail">
+      <a class="card" href="makale/ev-batarya-omru.html">
+        <div class="card__no">/ 01</div>
+        <span class="card__cat">Elektrikli Araç</span>
+        <h3 class="card__title">Bir EV bataryası gerçekte ne zaman ölür?</h3>
+        <p class="card__excerpt">Garanti rakamlarının arkasındaki eğriyi ve kapasiteyi gerçekten yiyen üç faktörü okuyoruz.</p>
+        <div class="card__foot"><span>14 dk</span><span class="card__arrow">↗</span></div>
+      </a>
+      <a class="card" href="rehberler.html">
+        <div class="card__no">/ 02</div>
+        <span class="card__cat">Kimya</span>
+        <h3 class="card__title">LiFePO₄ neden yavaşça standart hâline geliyor?</h3>
+        <p class="card__excerpt">Daha düşük yoğunluk, çok daha uzun ömür ve kobaltsız bir tedarik zinciri. Takas defteri.</p>
+        <div class="card__foot"><span>9 dk</span><span class="card__arrow">↗</span></div>
+      </a>
+      <a class="card" href="rehberler.html">
+        <div class="card__no">/ 03</div>
+        <span class="card__cat">Taşınabilir</span>
+        <h3 class="card__title">20.000 mAh powerbank neden telefonu 4 kez dolduramıyor?</h3>
+        <p class="card__excerpt">3,7 V’tan 5 V’a dönüşüm, verim kaybı ve etiketlerdeki gerçek matematik.</p>
+        <div class="card__foot"><span>7 dk</span><span class="card__arrow">↗</span></div>
+      </a>
+      <a class="card" href="rehberler.html">
+        <div class="card__no">/ 04</div>
+        <span class="card__cat">Güvenlik</span>
+        <h3 class="card__title">Şişen bataryayı fark etmenin ve güvenle atmanın yolu</h3>
+        <p class="card__excerpt">Erken uyarı işaretleri, yapılmaması gerekenler ve doğru geri dönüşüm noktaları.</p>
+        <div class="card__foot"><span>6 dk</span><span class="card__arrow">↗</span></div>
+      </a>
+      <a class="card" href="rehberler.html">
+        <div class="card__no">/ 05</div>
+        <span class="card__cat">Ev Depolama</span>
+        <h3 class="card__title">10 kWh ev bataryası kendini kaç yılda amorti eder?</h3>
+        <p class="card__excerpt">Güneş, tarife farkları ve çevrim maliyeti üzerinden dürüst bir geri ödeme hesabı.</p>
+        <div class="card__foot"><span>11 dk</span><span class="card__arrow">↗</span></div>
+      </a>
+      <a class="card" href="rehberler.html">
+        <div class="card__no">/ 06</div>
+        <span class="card__cat">Kimya</span>
+        <h3 class="card__title">Katı hâl bataryalar: hype ile takvim arasındaki mesafe</h3>
+        <p class="card__excerpt">Neyi çözüyor, hangi üretim duvarına çarpıyor ve ne zaman arabanıza giriyor?</p>
+        <div class="card__foot"><span>12 dk</span><span class="card__arrow">↗</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KARŞILAŞTIRMA ===================== -->
+<section class="section ctx-paper pad">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-head__t">
+        <span class="kicker">İnteraktif</span>
+        <h2 class="h2" style="margin-top:14px">Kimyaları yan yana koy</h2>
+      </div>
+      <p class="dim" style="max-width:34ch;font-size:.95rem">Üç ana hücre kimyasının aynı ölçeklerdeki dürüst karşılaştırması. Sekmeye dokun.</p>
+    </div>
+
+    <div class="compare reveal" data-d="1" data-compare>
+      <div class="compare__tabs" role="tablist" aria-label="Kimya seçimi">
+        <button class="compare__tab" role="tab" aria-selected="true"  aria-controls="p-nmc" id="t-nmc">NMC (Li-ion)</button>
+        <button class="compare__tab" role="tab" aria-selected="false" aria-controls="p-lfp" id="t-lfp">LiFePO₄ (LFP)</button>
+        <button class="compare__tab" role="tab" aria-selected="false" aria-controls="p-lto" id="t-lto">LTO</button>
+      </div>
+
+      <!-- NMC -->
+      <div class="compare__body" role="tabpanel" id="p-nmc" aria-labelledby="t-nmc">
+        <div class="spec-list">
+          <div class="spec"><span class="spec__k">Nominal gerilim</span><span class="spec__v">3,7 V</span></div>
+          <div class="spec"><span class="spec__k">Enerji yoğunluğu</span><span class="spec__v"><b>150–250 Wh/kg</b></span></div>
+          <div class="spec"><span class="spec__k">Çevrim ömrü</span><span class="spec__v">1.000–2.000</span></div>
+          <div class="spec"><span class="spec__k">Termal kararlılık</span><span class="spec__v">Orta</span></div>
+          <div class="spec"><span class="spec__k">Tipik kullanım</span><span class="spec__v">Telefon, uzun menzilli EV</span></div>
+        </div>
+        <div class="gauge">
+          <div class="gauge__row"><span class="lbl"><span>Enerji yoğunluğu</span><span>Yüksek</span></span><span class="gauge__bar"><i data-fill="92%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Ömür</span><span>Orta</span></span><span class="gauge__bar"><i data-fill="48%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Güvenlik</span><span>Orta</span></span><span class="gauge__bar is-copper"><i data-fill="55%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Maliyet avantajı</span><span>Düşük</span></span><span class="gauge__bar is-copper"><i data-fill="40%"></i></span></div>
+        </div>
+      </div>
+
+      <!-- LFP -->
+      <div class="compare__body" role="tabpanel" id="p-lfp" aria-labelledby="t-lfp" hidden>
+        <div class="spec-list">
+          <div class="spec"><span class="spec__k">Nominal gerilim</span><span class="spec__v">3,2 V</span></div>
+          <div class="spec"><span class="spec__k">Enerji yoğunluğu</span><span class="spec__v">90–160 Wh/kg</span></div>
+          <div class="spec"><span class="spec__k">Çevrim ömrü</span><span class="spec__v"><b>3.000–6.000</b></span></div>
+          <div class="spec"><span class="spec__k">Termal kararlılık</span><span class="spec__v"><b>Çok yüksek</b></span></div>
+          <div class="spec"><span class="spec__k">Tipik kullanım</span><span class="spec__v">Ev depolama, şehir içi EV</span></div>
+        </div>
+        <div class="gauge">
+          <div class="gauge__row"><span class="lbl"><span>Enerji yoğunluğu</span><span>Orta</span></span><span class="gauge__bar"><i data-fill="55%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Ömür</span><span>Çok yüksek</span></span><span class="gauge__bar"><i data-fill="90%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Güvenlik</span><span>Çok yüksek</span></span><span class="gauge__bar is-copper"><i data-fill="92%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Maliyet avantajı</span><span>Yüksek</span></span><span class="gauge__bar is-copper"><i data-fill="82%"></i></span></div>
+        </div>
+      </div>
+
+      <!-- LTO -->
+      <div class="compare__body" role="tabpanel" id="p-lto" aria-labelledby="t-lto" hidden>
+        <div class="spec-list">
+          <div class="spec"><span class="spec__k">Nominal gerilim</span><span class="spec__v">2,4 V</span></div>
+          <div class="spec"><span class="spec__k">Enerji yoğunluğu</span><span class="spec__v">60–110 Wh/kg</span></div>
+          <div class="spec"><span class="spec__k">Çevrim ömrü</span><span class="spec__v"><b>7.000–20.000</b></span></div>
+          <div class="spec"><span class="spec__k">Termal kararlılık</span><span class="spec__v"><b>Olağanüstü</b></span></div>
+          <div class="spec"><span class="spec__k">Tipik kullanım</span><span class="spec__v">Hızlı şarj, aşırı soğuk, raylı</span></div>
+        </div>
+        <div class="gauge">
+          <div class="gauge__row"><span class="lbl"><span>Enerji yoğunluğu</span><span>Düşük</span></span><span class="gauge__bar"><i data-fill="32%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Ömür</span><span>Eşsiz</span></span><span class="gauge__bar"><i data-fill="100%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Güvenlik</span><span>Eşsiz</span></span><span class="gauge__bar is-copper"><i data-fill="98%"></i></span></div>
+          <div class="gauge__row"><span class="lbl"><span>Maliyet avantajı</span><span>Çok düşük</span></span><span class="gauge__bar is-copper"><i data-fill="22%"></i></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ALINTI / MANİFESTO ===================== -->
+<section class="section pad-sm">
+  <div class="wrap">
+    <blockquote class="pullquote reveal" style="max-width:24ch;margin-inline:auto;text-align:center;border:0;padding:0;font-size:clamp(1.8rem,4vw,3.2rem)">
+      “Bir bataryayı anlamak, onu doğru kullanmanın yarısıdır. Diğer yarısı sabırdır.”
+      <cite>Yenipil — yayın ilkesi</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ===================== BÜLTEN ===================== -->
+<section class="section ctx-paper pad" id="bulten">
+  <div class="wrap">
+    <div class="news reveal">
+      <div class="news__in">
+        <div>
+          <span class="kicker">İki haftada bir</span>
+          <h2 class="h2" style="margin:14px 0 10px">Hücre Notları</h2>
+          <p class="dim" style="max-width:40ch">Yeni dosyalar, kısa teknik notlar ve piyasadaki yanlış bilgilerin düzeltmeleri. Spam yok, tek dokunuşla çıkış.</p>
+        </div>
+        <form data-news novalidate>
+          <label class="kicker kicker--bare" for="em" style="display:block;margin-bottom:10px">E-posta adresin</label>
+          <div class="field">
+            <input id="em" type="email" placeholder="ad@ornek.com" aria-label="E-posta" />
+            <button class="btn btn--charge" type="submit">Katıl</button>
+          </div>
+          <p class="dim" style="font-size:.72rem;margin-top:12px;font-family:var(--mono);letter-spacing:.04em">KVKK · verilerin yalnızca bülten için kullanılır.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="foot ctx-ink">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="30" height="30" rx="3" stroke="currentColor" stroke-opacity=".3"/>
+          <path d="M4 18 L12 18 L15 8 L19 24 L22 14 L28 14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__name">yeni<b>pil</b></span>
+      </a>
+      <p class="foot__mini">Enerji depolamayı dürüstçe anlatan bağımsız yayın. Üretici değil, okur için yazıyoruz.</p>
+    </div>
+    <div>
+      <h4>Bölümler</h4>
+      <ul>
+        <li><a href="rehberler.html#kimya">Kimyalar</a></li>
+        <li><a href="rehberler.html#ev">Elektrikli Araç</a></li>
+        <li><a href="rehberler.html#depolama">Ev & Güneş</a></li>
+        <li><a href="rehberler.html#tasinabilir">Taşınabilir Güç</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Yayın</h4>
+      <ul>
+        <li><a href="hakkinda.html">Hakkında</a></li>
+        <li><a href="hakkinda.html#yontem">Yöntem</a></li>
+        <li><a href="sozluk.html">Sözlük</a></li>
+        <li><a href="#bulten">Bülten</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Takip</h4>
+      <ul>
+        <li><a href="#">RSS</a></li>
+        <li><a href="#">YouTube</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">İletişim</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot__bottom">
+    <span>© 2026 Yenipil</span>
+    <span>yenipil.com — enerji depolamanın dergisi</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

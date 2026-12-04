@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hakkında — Yenipil</title>
+<meta name="description" content="Yenipil neden var, nasıl çalışır ve bağımsızlığını nasıl korur? Yayın ilkeleri ve test yöntemi." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23100F0D'/%3E%3Cpath d='M4 18 L12 18 L15 8 L19 24 L22 14 L28 14' fill='none' stroke='%23C9501F' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..620;1,9..144,380..560&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<style>
+  .principle { display:grid; gap:1px; background:var(--line); border-block:1px solid var(--line); }
+  @media (min-width:760px){ .principle { grid-template-columns:repeat(3,1fr); } }
+  .principle__c { background:var(--bg); padding:clamp(24px,2.6vw,38px); display:grid; gap:14px; }
+  .principle__n { font-family:var(--mono); font-size:.7rem; color:var(--charge); letter-spacing:.14em; }
+  .principle__t { font-family:var(--display); font-size:1.4rem; letter-spacing:-.01em; }
+  .principle__d { color:var(--dim); font-size:.92rem; line-height:1.6; }
+  .steps { counter-reset:s; display:grid; gap:0; }
+  .step { display:grid; grid-template-columns:auto 1fr; gap:22px; padding:26px 0; border-bottom:1px solid var(--line); align-items:start; }
+  .step::before { counter-increment:s; content:counter(s,decimal-leading-zero); font-family:var(--mono); font-size:.8rem; color:var(--copper); letter-spacing:.1em; padding-top:4px; }
+  .step h3 { font-family:var(--display); font-size:1.3rem; margin-bottom:8px; }
+  .step p { color:var(--dim); font-size:.95rem; line-height:1.6; max-width:60ch; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__bar">
+    <a class="brand" href="index.html" aria-label="Yenipil ana sayfa"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="3" stroke="currentColor" stroke-opacity=".3"/><path d="M4 18 L12 18 L15 8 L19 24 L22 14 L28 14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand__name">yeni<b>pil</b></span></a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="rehberler.html">Rehberler</a>
+      <a href="rehberler.html#ev">Elektrikli Araç</a>
+      <a href="sozluk.html">Sözlük</a>
+      <a href="hakkinda.html" aria-current="page">Hakkında</a>
+    </nav>
+    <div class="nav-right"><a href="index.html#bulten" class="btn btn--charge">Bültene Katıl</a><button class="burger" aria-label="Menü" aria-expanded="false"><span></span><span></span></button></div>
+  </div>
+</header>
+
+<section class="section pad">
+  <div class="wrap">
+    <span class="kicker reveal">Hakkında</span>
+    <h1 class="display reveal" data-d="1" style="font-size:clamp(2.6rem,7vw,6rem);margin:16px 0 28px;max-width:16ch">Pili anlatan, satmayan bir yayın.</h1>
+    <div class="grid12">
+      <p class="lead reveal" data-d="2" style="grid-column:span 7;max-width:none">
+        Yenipil, enerji depolamayı — telefondaki çekirdekten elektrikli aracın paketine kadar —
+        sade ve dürüst biçimde anlatmak için var. Üretici broşürlerindeki parlak rakamların arkasına
+        geçip, bir bataryayı gerçekte neyin iyi, neyin kötü yaptığını konuşuyoruz.
+      </p>
+      <p class="reveal dim" data-d="3" style="grid-column:span 4;grid-column-start:9;font-size:.95rem;line-height:1.7">
+        Bağımsız bir yayınız. Hiçbir markadan ücret almadan yazıyoruz; önerilerimiz okurun
+        çıkarına göre, reklam verenin değil.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section ctx-paper pad">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="sec-head__t"><span class="kicker">İlkeler</span><h2 class="h2" style="margin-top:14px">Neye inanıyoruz</h2></div></div>
+    <div class="principle reveal" data-d="1">
+      <div class="principle__c"><span class="principle__n">01</span><h3 class="principle__t">Rakam, iddiadan önce gelir</h3><p class="principle__d">Her teknik iddiayı ölçülebilir bir veriye dayandırmaya çalışırız. “Daha iyi” yerine “%X daha fazla” demeyi tercih ederiz.</p></div>
+      <div class="principle__c"><span class="principle__n">02</span><h3 class="principle__t">Sadelik, basitleştirme değildir</h3><p class="principle__d">Karmaşık konuyu anlaşılır anlatırız ama yanlış anlatmayız. Gerektiğinde “kesin cevabı yok” demekten çekinmeyiz.</p></div>
+      <div class="principle__c"><span class="principle__n">03</span><h3 class="principle__t">Okur, reklam vereni yener</h3><p class="principle__d">Bir ürün kötüyse kötü deriz. Bağımsızlığımız tek sermayemiz; onu hiçbir iş birliğine değişmeyiz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section pad" id="yontem">
+  <div class="wrap">
+    <div class="grid12">
+      <div style="grid-column:span 4">
+        <span class="kicker reveal">Yöntem</span>
+        <h2 class="h2 reveal" data-d="1" style="margin-top:14px">Bir dosyayı nasıl hazırlıyoruz?</h2>
+        <p class="dim reveal" data-d="2" style="margin-top:16px;font-size:.95rem;line-height:1.7">Her yazı aynı disiplinden geçer; amaç, okuduğun her cümlenin arkasında bir kaynak olması.</p>
+      </div>
+      <div style="grid-column:span 7;grid-column-start:6">
+        <div class="steps reveal" data-d="1">
+          <div class="step"><div><h3>Soruyu daraltırız</h3><p>“Batarya iyi mi” gibi belirsiz bir sorudan, ölçülebilir bir soruya (“8 yılda kaç km menzil kaybı”) ineriz.</p></div></div>
+          <div class="step"><div><h3>Birincil kaynağa gideriz</h3><p>Üretici teknik dökümanları, standart test sonuçları ve hakemli çalışmalar; forum söylentisi değil.</p></div></div>
+          <div class="step"><div><h3>Veriyi günlüğe çeviririz</h3><p>Laboratuvar koşullarını gerçek kullanım senaryolarıyla sınarız; grafikleri kendi elimizle çizeriz.</p></div></div>
+          <div class="step"><div><h3>Belirsizliği işaretleriz</h3><p>Bir rakam tahminse tahmin olduğunu, aralıklıysa aralığını açıkça yazarız.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section ctx-paper pad">
+  <div class="wrap" style="text-align:center;max-width:52ch;margin-inline:auto">
+    <span class="kicker kicker--bare reveal" style="justify-content:center">İletişim</span>
+    <h2 class="h2 reveal" data-d="1" style="margin:14px 0 18px">Bir düzeltme, soru ya da öneri mi var?</h2>
+    <p class="dim reveal" data-d="2">Yanlış bir rakam gördüysen bize yaz; kaynaklı her düzeltmeyi ciddiye alır ve yayınlarız.</p>
+    <div class="reveal" data-d="3" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px">
+      <a href="mailto:merhaba@yenipil.com" class="btn btn--charge">merhaba@yenipil.com</a>
+      <a href="index.html#bulten" class="btn">Bültene katıl <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot ctx-ink">
+  <div class="wrap foot__grid">
+    <div class="foot__brand"><a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="3" stroke="currentColor" stroke-opacity=".3"/><path d="M4 18 L12 18 L15 8 L19 24 L22 14 L28 14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand__name">yeni<b>pil</b></span></a><p class="foot__mini">Enerji depolamayı dürüstçe anlatan bağımsız yayın. Üretici değil, okur için yazıyoruz.</p></div>
+    <div><h4>Bölümler</h4><ul><li><a href="rehberler.html#kimya">Kimyalar</a></li><li><a href="rehberler.html#ev">Elektrikli Araç</a></li><li><a href="rehberler.html#depolama">Ev & Güneş</a></li><li><a href="rehberler.html#tasinabilir">Taşınabilir Güç</a></li></ul></div>
+    <div><h4>Yayın</h4><ul><li><a href="hakkinda.html">Hakkında</a></li><li><a href="hakkinda.html#yontem">Yöntem</a></li><li><a href="sozluk.html">Sözlük</a></li><li><a href="index.html#bulten">Bülten</a></li></ul></div>
+    <div><h4>Takip</h4><ul><li><a href="#">RSS</a></li><li><a href="#">YouTube</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">İletişim</a></li></ul></div>
+  </div>
+  <div class="wrap foot__bottom"><span>© 2026 Yenipil</span><span>yenipil.com — enerji depolamanın dergisi</span></div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

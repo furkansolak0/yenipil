@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bir EV bataryası gerçekte ne zaman ölür? — yenipil</title>
+<meta name="description" content="Üreticiler 8 yıl ya da 160.000 km garanti verir. Ama kapasite kaybı doğrusal değildir ve “ölüm” diye bir an yoktur. Laboratuvar eğrilerini günlük sürüşe çevirdik.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23151a19'/%3E%3Crect x='11' y='6' width='10' height='21' rx='2' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3Crect x='14' y='3.5' width='4' height='3' fill='%23fff'/%3E%3Crect x='13.4' y='15' width='5.2' height='9.6' fill='%2300c08b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__bar">
+    <a class="logo" href="../index.html" aria-label="yenipil ana sayfa"><span class="l1">yeni</span><span class="l2">pil<i></i></span></a>
+    <nav class="nav" id="nav" aria-label="Ana menü"><a href="../haberler.html">Haberler</a><a href="../rehberler.html" aria-current="page">Rehberler</a><a href="../elektrikli-araclar.html">Elektrikli Araçlar</a><span class="sep"></span><a class="soft" href="../sozluk.html">Sözlük</a><a class="soft" href="../hakkinda.html">Hakkında</a></nav>
+    <div class="top__right">
+      <button class="icon-btn" id="searchBtn" aria-label="Ara" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.6-4.6"/></svg></button>
+      <button class="icon-btn burger" id="menuBtn" aria-label="Menü" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="search-pop" id="searchPop">
+    <form class="wrap" action="../elektrikli-araclar.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Araç ara: marka, model…" aria-label="Araç ara">
+      <button class="btn btn--accent" type="submit">Ara</button>
+    </form>
+  </div>
+</header>
+
+<main>
+<section class="art-head"><div class="wrap">
+  <nav class="crumbs"><a href="../index.html">Ana sayfa</a><a href="../rehberler.html">Rehberler</a><a href="../rehberler.html#ev">Elektrikli araç</a></nav>
+  <h1 style="max-width:22ch">Bir EV bataryası gerçekte ne zaman “ölür”?</h1>
+  <p class="dek" style="max-width:62ch">Üreticiler 8 yıl ya da 160.000 km garanti verir. Ama kapasite kaybı doğrusal değildir ve “ölüm” diye bir an yoktur. Laboratuvar eğrilerini günlük sürüşe çevirdik.</p>
+  <p class="meta"><span class="by">yenipil yayın kurulu</span><span>4 Aralık 2026</span><span>14 dk okuma</span></p>
+</div></section>
+<div class="wrap">
+  <figure class="art-fig"><img src="../assets/img/haber/omru.jpg" alt="Elektrikli otomobil batarya paketi"><figcaption>Bir elektrikli otomobilden çıkarılmış 16 kWh&#x27;lik Li-ion paket. Fotoğraf: Wolfmann, CC BY 4.0, Wikimedia Commons</figcaption></figure>
+  <div class="art-wrap">
+    <article class="prose">
+<p id="giris">
+            Bir elektrikli araç bataryasının bir gün aniden duracağını, sonra da hurdaya çıkacağını
+            düşünmek yaygın bir korku. Oysa gerçek çok daha sıkıcı ve çok daha iyi haber: batarya
+            “ölmez”, yavaşça küçülür. Bugün 450 km giden bir araç, sekiz yıl sonra belki 390 km gider.
+            Bu bir arıza değil, beklenen bir yıpranmadır. Sorulması gereken soru “ne zaman bozulur”
+            değil, “benim kullanımımda ne kadar hızlı küçülür” olmalı.
+          </p>
+<p>
+            Endüstri bu yıpranmayı iki ayrı süreçte inceler ve ikisini karıştırmak, internetteki
+            tartışmaların yarısının sebebidir: <strong>takvim yaşlanması</strong> (batarya sadece
+            var olduğu için, kullanılmasa bile yaşlanır) ve <strong>çevrim yaşlanması</strong>
+            (her şarj–deşarj turu biraz aşınma bırakır). Günlük hayatta ikisi aynı anda çalışır.
+          </p>
+<h2 id="b1">Kaybın şekli: baştaki hızlı düşüş yanıltır</h2>
+<p>
+            Yeni bir aracın ilk aylarda kapasitesinin bir miktar düşmesi beni en çok panikleten
+            soruların kaynağı. “Daha yeni aldım, şimdiden %3 gitti!” Bunun teknik bir adı var:
+            ilk şarjlarda anot yüzeyinde <a class="ulink" href="../sozluk.html">SEI katmanı</a>
+            (katı elektrolit arayüzü) oluşur. Bu katman bir miktar lityumu kalıcı olarak hapseder;
+            karşılığında bataryayı stabil tutar. Yani baştaki küçük kayıp, bir kusur değil, sağlıklı
+            olgunlaşmanın bedelidir. Eğri bu yüzden başta dik, sonra uzun süre yataydır.
+          </p>
+<figure class="fig">
+<svg aria-label="Takvim ve çevrim yaşlanması eğrisi" role="img" viewbox="0 0 760 360">
+<g transform="translate(70,40)">
+<g stroke="#151a19" stroke-opacity=".1">
+<line x1="0" x2="0" y1="0" y2="250"></line>
+<line x1="0" x2="620" y1="250" y2="250"></line>
+<line x1="0" x2="620" y1="62.5" y2="62.5"></line>
+<line x1="0" x2="620" y1="125" y2="125"></line>
+<line x1="0" x2="620" y1="187.5" y2="187.5"></line>
+</g>
+<!-- %80 eşik -->
+<line stroke="#6b7774" stroke-dasharray="6 6" stroke-width="1.3" x1="0" x2="620" y1="100" y2="100"></line>
+<!-- sağlıklı kullanım -->
+<path d="M0 0 C60 30 90 42 150 50 C280 66 430 86 620 118" fill="none" stroke="#00a676" stroke-linecap="round" stroke-width="3"></path>
+<!-- agresif kullanım (ısı+hızlı şarj) -->
+<path d="M0 0 C50 34 80 52 150 66 C280 92 420 128 620 192" fill="none" stroke="#5aa9e6" stroke-dasharray="2 7" stroke-linecap="round" stroke-width="3"></path>
+<circle cx="620" cy="118" fill="#00a676" r="5"></circle>
+<circle cx="620" cy="192" fill="#5aa9e6" r="5"></circle>
+<g fill="#6b7774" font-family="Lexend, sans-serif" font-size="12" letter-spacing="1">
+<text x="-46" y="4">100%</text>
+<text x="-40" y="104">80%</text>
+<text x="-40" y="192">70%</text>
+<text x="0" y="272">0</text>
+<text x="290" y="272">8 yıl</text>
+<text x="572" y="272">15 yıl</text>
+<text fill="#6b7774" x="360" y="92">garanti eşiği</text>
+<text fill="#00a676" x="430" y="135">sağlıklı kullanım</text>
+<text fill="#5aa9e6" x="360" y="210">sıcak iklim + sık DC şarj</text>
+</g>
+</g>
+</svg>
+<figcaption><b>Şekil 02</b> Aynı araç, iki farklı kullanım senaryosunda tahmini kapasite eğrisi.</figcaption>
+</figure>
+<h2 id="b2">Isı: tartışmasız baş düşman</h2>
+<p>
+            Bir lityum bataryanın en sevmediği şey yüksek sıcaklıkta beklemektir. Kimyasal tepkimeler
+            sıcakken hızlanır; istediğimiz tepkime de, istemediğimiz yan tepkimeler de. Kaba bir kural
+            olarak, çalışma sıcaklığındaki her 10 °C’lik kalıcı artış, takvim yaşlanmasını yaklaşık
+            iki katına çıkarır. Bu yüzden Arizona’daki bir araçla Trabzon’daki bir aracın sekiz yıl
+            sonraki durumu aynı olmaz.
+          </p>
+<p>
+            Pratikte bu, iyi bir termal yönetim sisteminin (sıvı soğutmalı paketler) neden pasif
+            soğutmalı ucuz paketlerden uzun ömürlü olduğunu açıklar. Aracı yaz ortasında dolu şarjla
+            güneş altında saatlerce bırakmak, ömür açısından birkaç hızlı şarjdan daha pahalıya gelebilir.
+          </p>
+<blockquote >
+            Bataryayı yoran şey çoğu zaman sürmek değil, yanlış durumda beklemesine izin vermektir.
+            <cite>Yenipil — Dosya 01</cite>
+</blockquote>
+<h2 id="b3">%20–80 kuralı gerçekten işe yarıyor mu?</h2>
+<p>
+            Evet, ama abartıldığı kadar değil. Bataryayı sürekli %100’de tutmak, özellikle sıcakla
+            birleşince hücre üzerindeki gerilim baskısını artırır ve yaşlanmayı hızlandırır. Günlük
+            kullanımda şarj sınırını %80–90 aralığında tutmak, uzun yolda ise %100’e çıkmak dengeli
+            bir alışkanlıktır. Tersi uçta, bataryayı aylarca %5 seviyesinde unutmak da zararlıdır;
+            derin deşarjda bekleme ayrı bir yıpranma kaynağıdır.
+          </p>
+<p>
+            Önemli bir ayrıntı: LFP (LiFePO₄) kimyalı paketlerde üreticiler genellikle haftada bir
+            kez %100’e çıkmayı önerir — bunun sebebi ömür değil, bataryanın şarj durumunu doğru
+            ölçebilmesi (kalibrasyon). Yani “hep %80’de tut” tavsiyesi her kimyaya birebir uymaz.
+          </p>
+<div class="callout">
+<span class="kicker">Kısa not</span>
+<p>“Şarj yüzdesi” aslında bir tahmindir. BMS, gerilim ve akımdan bir model kurup size
+              yüzde gösterir. Zamanla bu tahmin kayar; ara sıra tam dolu–tam boş çevrimi, aracın
+              kendini yeniden kalibre etmesine yardım eder.</p>
+</div>
+<h2 id="b4">Hızlı şarjın bedeli: var ama küçük</h2>
+<p>
+            DC hızlı şarj, hücrelere yüksek akım bastığı için ısı üretir ve teorik olarak yaşlanmayı
+            artırır. Ancak modern paketlerde soğutma ve akıllı şarj eğrileri bu etkiyi büyük ölçüde
+            dizginler. Geniş saha verileri, ağırlıklı olarak evde AC şarj eden araçlarla sürekli DC
+            şarj edenler arasında ömür farkının çoğu kullanıcının sandığından çok daha küçük olduğunu
+            gösteriyor. Mesele “hiç hızlı şarj etme” değil, “her gün, sıcakken, %100’e kadar hızlı
+            şarj etme” alışkanlığından kaçınmaktır.
+          </p>
+<table  style="margin:2.2em 0">
+<thead>
+<tr><th>Alışkanlık</th><th>Ömre etkisi</th><th>Öneri</th></tr>
+</thead>
+<tbody>
+<tr><td>Günlük %100 dolu bırakmak</td><td class="num">Yüksek</td><td>Günlük sınırı %80–90</td></tr>
+<tr><td>Sıcakta dolu park</td><td class="num">Yüksek</td><td>Gölge + daha düşük şarj</td></tr>
+<tr><td>Sık DC hızlı şarj</td><td class="num">Düşük–Orta</td><td>Uzun yol için sakla</td></tr>
+<tr><td>Ara sıra tam çevrim</td><td class="num">Faydalı</td><td>Kalibrasyon için iyi</td></tr>
+<tr><td>Aylarca %5’te unutmak</td><td class="num">Orta–Yüksek</td><td>%40–60’ta depola</td></tr>
+</tbody>
+</table>
+<h2 id="b5">İkinci el alırken SoH’u okumak</h2>
+<p>
+            İkinci el bir elektrikli araçta en kritik sayı kilometre değil, <strong>SoH</strong>
+            (State of Health — sağlık durumu) yüzdesidir. SoH, bataryanın bugünkü kullanılabilir
+            kapasitesinin, fabrikadan çıktığı günkü kapasiteye oranıdır. %90 SoH, paketin ömrünün
+            yaklaşık onda birini harcadığı anlamına gelir.
+          </p>
+<ul >
+<li>Aracın kendi servis menüsünden ya da OBD okuyucuyla SoH’u talep edin; tek bir “menzil” tahminine güvenmeyin.</li>
+<li>Soğuk havada gösterilen düşük menzili kalıcı kayıpla karıştırmayın; soğuk kapasiteyi geçici kısar.</li>
+<li>Aynı yaş ve kilometredeki iki araçtan SoH’u yüksek olanı, geçmişte daha iyi bakılmış demektir.</li>
+<li>Garanti devrini sorun: pek çok üretici bataryayı ilk sahibe değil araca bağlar.</li>
+</ul>
+<h2 id="b6">Pratik özet</h2>
+<p>
+            Bataryanıza iyi bakmak bir fedakârlık değil, birkaç basit alışkanlıktır. Günlük şarjı
+            %80–90’da tutun, aracı sıcakta dolu park etmekten kaçının, hızlı şarjı uzun yollara
+            saklayın ve ara sıra tam bir çevrim yapıp sistemin kendini kalibre etmesine izin verin.
+            Gerisi mühendislerin işi — ve iyi haber şu ki bu iş her yıl biraz daha iyi yapılıyor.
+          </p>
+<div class="hr" style="margin:3em 0 2em"></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<span class="tag">Elektrikli Araç</span>
+<span class="tag">SoH</span>
+<span class="tag">Kapasite Kaybı</span>
+<span class="tag">BMS</span>
+</div>
+</article>
+    <aside><nav class="toc" aria-label="İçindekiler"><p class="kicker" style="margin-bottom:10px">İçindekiler</p><a href="#b1">Kaybın şekli: baştaki hızlı düşüş yanıltır</a><a href="#b2">Isı: tartışmasız baş düşman</a><a href="#b3">%20–80 kuralı gerçekten işe yarıyor mu?</a><a href="#b4">Hızlı şarjın bedeli: var ama küçük</a><a href="#b5">İkinci el alırken SoH’u okumak</a><a href="#b6">Pratik özet</a></nav></aside>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <a class="logo" href="../index.html" aria-label="yenipil ana sayfa"><span class="l1">yeni</span><span class="l2">pil<i></i></span></a>
+      <p class="foot__about">Pil, batarya ve elektrikli araçlar üzerine Türkçe haber, rehber ve teknik veri. Bağımsız; üreticiler için değil, okurlar için.</p>
+      <form class="news-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='Teşekkürler';">
+        <input type="email" required placeholder="E-posta adresin" aria-label="E-posta">
+        <button class="btn btn--accent" type="submit">Abone ol</button>
+      </form>
+    </div>
+    <div><h4>Bölümler</h4><ul>
+      <li><a href="../haberler.html">Haberler</a></li>
+      <li><a href="../rehberler.html">Rehberler</a></li>
+      <li><a href="../elektrikli-araclar.html">Elektrikli Araçlar</a></li>
+      <li><a href="../sozluk.html">Sözlük</a></li></ul></div>
+    <div><h4>Veritabanı</h4><ul>
+      <li><a href="../elektrikli-araclar.html?status=current">Satıştaki araçlar</a></li>
+      <li><a href="../elektrikli-araclar.html?sort=range">En uzun menzil</a></li>
+      <li><a href="../elektrikli-araclar.html?sort=eff">En verimli</a></li>
+      <li><a href="../elektrikli-araclar.html?hp=1">Isı pompalılar</a></li></ul></div>
+    <div><h4>Yenipil</h4><ul>
+      <li><a href="../hakkinda.html">Hakkında</a></li>
+      <li><a href="../hakkinda.html#yontem">Veri yöntemi</a></li>
+      <li><a href="../hakkinda.html#iletisim">İletişim</a></li></ul></div>
+  </div>
+  <div class="wrap foot__bottom"><span>© 2026 yenipil.com</span><span>Araç teknik verileri: EV Database (ev-database.org) · Fotoğrafların hakları sahiplerine aittir.</span></div>
+</footer>
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>

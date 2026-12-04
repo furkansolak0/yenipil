@@ -1,0 +1,7 @@
+# Kullanılmayan eski dosyalar
+assets/img/cars/
+assets/data/evs.json
+.claude/
+.DS_Store
+*.part
+__pycache__/

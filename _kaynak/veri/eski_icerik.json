@@ -1,0 +1,276 @@
+{
+ "terms": [
+  {
+   "t": "Amper-saat",
+   "k": "Ah",
+   "d": "Bir bataryanın <b>yük kapasitesi</b>. 1 Ah, bir saat boyunca 1 amper verebilme demektir. mAh ise onun binde biri. Enerjiyi değil, yük miktarını ölçer."
+  },
+  {
+   "t": "Anot",
+   "k": "",
+   "d": "Deşarj sırasında elektronların dışarı aktığı <b>negatif elektrot</b>. Lityum bataryalarda genellikle grafittir; lityum iyonlarını geçici olarak barındırır."
+  },
+  {
+   "t": "AC / DC şarj",
+   "k": "",
+   "d": "<b>AC</b> (alternatif akım) şarj yavaştır ve dönüşümü araç yapar; <b>DC</b> (doğru akım) hızlı şarj akımı doğrudan bataryaya basar, bu yüzden çok daha hızlıdır."
+  },
+  {
+   "t": "BMS",
+   "k": "Batarya Yönetimi",
+   "d": "Paketin <b>beyni</b>. Her hücrenin gerilimini ve sıcaklığını izler, dengeler, aşırı şarj/deşarjı engeller ve şarj yüzdesini tahmin eder."
+  },
+  {
+   "t": "Balanslama",
+   "k": "",
+   "d": "Bir paketteki hücrelerin şarj seviyelerini <b>eşitleme</b> işlemi. En zayıf hücre paketin sınırını belirlediği için kritik öneme sahiptir."
+  },
+  {
+   "t": "C-oranı",
+   "k": "C-rate",
+   "d": "Bataryanın kapasitesine göre <b>şarj/deşarj hızı</b>. 1C, bataryayı bir saatte boşaltan akımdır; 2C yarım saatte, 0,5C iki saatte. Yüksek C-oranı daha çok ısı demektir."
+  },
+  {
+   "t": "Çevrim ömrü",
+   "k": "",
+   "d": "Kapasite belirli bir eşiğin (genelde %80) altına düşene kadar bataryanın dayanabildiği <b>tam şarj-deşarj sayısı</b>."
+  },
+  {
+   "t": "Katot",
+   "k": "",
+   "d": "Deşarjda elektronların girdiği <b>pozitif elektrot</b>. Kimyasını buradaki malzeme (NMC, LFP…) belirler; bataryanın karakteri çoğunlukla katottur."
+  },
+  {
+   "t": "DoD",
+   "k": "Deşarj Derinliği",
+   "d": "Bataryanın ne kadarının boşaltıldığı. %100 DoD tam boşalma; sığ çevrimler (düşük DoD) <b>ömrü uzatır</b>."
+  },
+  {
+   "t": "Dendrit",
+   "k": "",
+   "d": "Hücre içinde oluşabilen iğnemsi lityum birikintileri. Ayırıcıyı delip <b>kısa devreye</b> yol açabildiği için tehlikelidir; katı hâl bataryaların çözmeye çalıştığı sorunlardan biri."
+  },
+  {
+   "t": "Enerji yoğunluğu",
+   "k": "Wh/kg",
+   "d": "Birim ağırlık başına saklanan enerji. Yüksek yoğunluk, <b>aynı menzil için daha hafif</b> paket demektir; EV’lerde en çok yarışılan ölçü."
+  },
+  {
+   "t": "Elektrolit",
+   "k": "",
+   "d": "İyonların anot ile katot arasında <b>yüzdüğü ortam</b>. Sıvı, jel veya katı olabilir; yanıcılığı güvenliğin merkezindeki konudur."
+  },
+  {
+   "t": "kWh",
+   "k": "Kilovat-saat",
+   "d": "Gerçek <b>enerji</b> birimi. Bir EV’nin “deposu” kWh ile ölçülür. 60 kWh’lik bir paket, kabaca 60 birim enerji saklar; menzilin asıl belirleyicisi budur."
+  },
+  {
+   "t": "kW",
+   "k": "Güç",
+   "d": "Enerjinin <b>ne kadar hızlı</b> aktığı. Şarj gücü (kW) ne kadar yüksekse o kadar hızlı dolar; motor gücü (kW) ne kadar yüksekse o kadar hızlanır."
+  },
+  {
+   "t": "LFP",
+   "k": "LiFePO₄",
+   "d": "Lityum demir fosfat. <b>Daha güvenli ve uzun ömürlü</b>, kobaltsız; karşılığında biraz daha düşük enerji yoğunluğu. Ev depolama ve giriş EV’lerde yükselen standart."
+  },
+  {
+   "t": "LTO",
+   "k": "Lityum Titanat",
+   "d": "Anotu titanat olan, <b>olağanüstü uzun ömürlü ve hızlı şarj olan</b> ama düşük yoğunluklu kimya. Ağır sanayi, raylı sistem ve aşırı soğukta kullanılır."
+  },
+  {
+   "t": "NMC",
+   "k": "Ni-Mn-Co",
+   "d": "Nikel-mangan-kobalt katotlu Li-ion. <b>Yüksek enerji yoğunluğu</b> sunar; uzun menzilli EV’lerin yaygın tercihi. Oranları (örn. 811) performansı belirler."
+  },
+  {
+   "t": "Nominal gerilim",
+   "k": "",
+   "d": "Bir hücrenin <b>ortalama çalışma voltajı</b>. Li-ion için ~3,7 V, LFP için ~3,2 V. Paketler bu hücreleri seri bağlayarak yüksek gerilime ulaşır."
+  },
+  {
+   "t": "SoC",
+   "k": "Şarj Durumu",
+   "d": "Bataryanın o anki <b>doluluk yüzdesi</b>. Telefonundaki “%73” tam olarak budur — ve aslında bir ölçüm değil, tahmindir."
+  },
+  {
+   "t": "SoH",
+   "k": "Sağlık Durumu",
+   "d": "Bugünkü kapasitenin ilk günkü kapasiteye <b>oranı</b>. İkinci el EV’de en kritik sayı; %90 SoH, ömrün onda birinin harcandığını gösterir."
+  },
+  {
+   "t": "SEI katmanı",
+   "k": "",
+   "d": "İlk şarjlarda anot yüzeyinde oluşan <b>koruyucu ince film</b>. Bir miktar lityumu kalıcı hapseder (baştaki küçük kapasite kaybının sebebi) ama bataryayı stabil tutar."
+  },
+  {
+   "t": "Separatör (Ayırıcı)",
+   "k": "",
+   "d": "Anot ile katodu <b>fiziksel olarak ayıran</b>, ama iyonların geçmesine izin veren gözenekli zar. Kısa devreyi önleyen ince ama kritik katman."
+  },
+  {
+   "t": "Termal kaçış",
+   "k": "Thermal Runaway",
+   "d": "Bir hücrenin ısınıp <b>kendi kendini besleyen</b> bir reaksiyona girmesi. Komşu hücreleri tetikleyebilir; paket tasarımı bunu yavaşlatmak üzerine kuruludur."
+  },
+  {
+   "t": "Tüketim",
+   "k": "kWh/100km",
+   "d": "Bir EV’nin 100 km’de harcadığı enerji. Yakıtın “litre/100km” karşılığı; <b>verimliliğin</b> en dürüst ölçüsü."
+  },
+  {
+   "t": "WLTP",
+   "k": "",
+   "d": "Avrupa’nın <b>standart menzil testi</b>. Gerçek dünyadan iyimser olma eğilimindedir; otobanda ve kışın gerçek menzil genelde bunun altındadır."
+  },
+  {
+   "t": "Wh",
+   "k": "Vat-saat",
+   "d": "Temel enerji birimi. <b>Ah × Volt = Wh.</b> Powerbank’leri karşılaştırmanın ve uçak kurallarını anlamanın doğru yolu mAh değil, Wh’tır."
+  }
+ ],
+ "rehber": [
+  {
+   "baslik": "Kimyalar",
+   "aciklama": "Hücrenin içindeki malzeme her şeyi belirler: ömür, güvenlik, fiyat ve menzil.",
+   "id": "kimya",
+   "items": [
+    {
+     "baslik": "LiFePO₄ neden yavaşça standart hâline geliyor?",
+     "ozet": "Kobaltsız tedarik, uzun ömür ve güvenlik; karşılığında bir miktar yoğunluk.",
+     "href": "#"
+    },
+    {
+     "baslik": "NMC oranları: 111, 532, 811 ne demek?",
+     "ozet": "Nikel–mangan–kobalt dengesini değiştirmek neyi kazandırıp neyi kaybettiriyor.",
+     "href": "#"
+    },
+    {
+     "baslik": "Katı hâl bataryalar: hype ile takvim arası",
+     "ozet": "Hangi sorunu çözüyor, hangi üretim duvarına çarpıyor, ne zaman gerçek olur?",
+     "href": "#"
+    },
+    {
+     "baslik": "Sodyum-iyon: ucuz ama yeterli mi?",
+     "ozet": "Lityumsuz bir gelecek mümkün mü; nerede mantıklı, nerede değil?",
+     "href": "#"
+    },
+    {
+     "baslik": "18650, 21700, 4680: format savaşları",
+     "ozet": "Silindirik hücre boyutları neden sürekli büyüyor ve bu neyi değiştiriyor?",
+     "href": "#"
+    },
+    {
+     "baslik": "Lityum nereden geliyor, nereye gidiyor?",
+     "ozet": "Çıkarımdan geri dönüşüme kadar bir hücrenin malzeme yolculuğu.",
+     "href": "#"
+    }
+   ]
+  },
+  {
+   "baslik": "Elektrikli Araç",
+   "aciklama": "Paketin içinden şarj istasyonuna kadar, pazarlamadan arınmış rakamlar.",
+   "id": "ev",
+   "items": [
+    {
+     "baslik": "Bir EV bataryası gerçekte ne zaman ölür?",
+     "ozet": "Garanti rakamlarının ardındaki eğri ve kapasiteyi gerçekten yiyen üç faktör.",
+     "href": "makale/ev-batarya-omru.html"
+    },
+    {
+     "baslik": "BMS ne yapar? Paketin görünmez beyni",
+     "ozet": "Hücre dengeleme, koruma ve menzil tahmini; bir paketi paket yapan yazılım.",
+     "href": "#"
+    },
+    {
+     "baslik": "Şarj eğrisi: neden hep “10→80” konuşuluyor?",
+     "ozet": "Son %20 neden bu kadar yavaş ve bu yol planlamasını nasıl değiştirir?",
+     "href": "#"
+    },
+    {
+     "baslik": "WLTP menzili neden tutmaz?",
+     "ozet": "Test döngüsü ile otoban gerçeği arasındaki farkı önceden hesaplamak.",
+     "href": "#"
+    },
+    {
+     "baslik": "Isı pompası menzile ne kadar katkı yapar?",
+     "ozet": "Kışın kaybedilen menzilin büyük kısmı bataryada değil, kabindedir.",
+     "href": "#"
+    },
+    {
+     "baslik": "V2L & V2G: aracı bir pil olarak kullanmak",
+     "ozet": "Aracınızdan ev beslemek ya da şebekeye güç satmak; gerçek mi, modaya mı?",
+     "href": "#"
+    }
+   ]
+  },
+  {
+   "baslik": "Ev & Güneş Depolama",
+   "aciklama": "Kendi ürettiğin enerjiyi saklamanın tekniği ve ekonomisi.",
+   "id": "depolama",
+   "items": [
+    {
+     "baslik": "10 kWh ev bataryası kaç yılda amorti olur?",
+     "ozet": "Tarife farkı, güneş ve çevrim maliyeti üzerinden dürüst geri ödeme.",
+     "href": "#"
+    },
+    {
+     "baslik": "Hibrit invertör mi, AC-bağlı batarya mı?",
+     "ozet": "Mevcut güneş kurulumuna batarya eklerken iki yolun artı ve eksileri.",
+     "href": "#"
+    },
+    {
+     "baslik": "kW mı kWh mi? Güç ile enerjiyi ayırmak",
+     "ozet": "Bir batarya “ne kadar hızlı” ile “ne kadar uzun” arasındaki fark.",
+     "href": "#"
+    }
+   ]
+  },
+  {
+   "baslik": "Taşınabilir Güç",
+   "aciklama": "Cepteki powerbank’ten kamp istasyonuna; etiketteki rakamın gerçeği.",
+   "id": "tasinabilir",
+   "items": [
+    {
+     "baslik": "20.000 mAh neden telefonu 4 kez doldurmaz?",
+     "ozet": "3,7 V’tan 5 V’a dönüşüm ve verim kaybının basit matematiği.",
+     "href": "#"
+    },
+    {
+     "baslik": "Uçakta kaç mAh batarya taşıyabilirsin?",
+     "ozet": "100 Wh / 160 Wh kuralı ve mAh’ı Wh’a çevirmenin pratik yolu.",
+     "href": "#"
+    },
+    {
+     "baslik": "Taşınabilir güç istasyonu alırken nelere bakmalı?",
+     "ozet": "LFP mi, sürekli güç mü, inverter dalga formu mu — öncelik sırası.",
+     "href": "#"
+    }
+   ]
+  },
+  {
+   "baslik": "Bakım & Güvenlik",
+   "aciklama": "Nadir ama ciddi; doğru bilgiyle tamamen yönetilebilir.",
+   "id": "guvenlik",
+   "items": [
+    {
+     "baslik": "Termal kaçış: nasıl başlar, nasıl önlenir?",
+     "ozet": "Zincirleme ısınmanın fiziği ve paket tasarımının bunu durdurma yolları.",
+     "href": "#"
+    },
+    {
+     "baslik": "Şişen bataryayı fark etmek ve güvenle atmak",
+     "ozet": "Erken işaretler, yapılmaması gerekenler ve doğru geri dönüşüm.",
+     "href": "#"
+    },
+    {
+     "baslik": "Ucuz şarj aleti neden risklidir?",
+     "ozet": "Koruma devresi, voltaj toleransı ve sertifika etiketlerini okumak.",
+     "href": "#"
+    }
+   ]
+  }
+ ]
+}

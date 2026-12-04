@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sözlük — Yenipil</title>
+<meta name="description" content="Batarya ve pil terimleri sözlüğü: C-oranı, SoC, SoH, BMS, kWh, enerji yoğunluğu ve daha fazlası, anlaşılır açıklamalarla." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23100F0D'/%3E%3Cpath d='M4 18 L12 18 L15 8 L19 24 L22 14 L28 14' fill='none' stroke='%23C9501F' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..620;1,9..144,380..560&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<style>
+  .glossary { display:grid; gap:1px; background:var(--line); border-block:1px solid var(--line); }
+  @media (min-width:760px){ .glossary { grid-template-columns:1fr 1fr; } }
+  .term { background:var(--bg); padding:clamp(22px,2.4vw,32px); display:grid; gap:10px; transition:background .4s var(--ease); }
+  .term:hover { background:var(--surf); }
+  .term__t { font-family:var(--display); font-size:1.3rem; letter-spacing:-.01em; display:flex; align-items:baseline; gap:12px; }
+  .term__t .abbr { font-family:var(--mono); font-size:.66rem; letter-spacing:.14em; color:var(--copper); text-transform:uppercase; border:1px solid var(--line-2); padding:3px 8px; border-radius:999px; }
+  .term__d { color:var(--dim); font-size:.95rem; line-height:1.6; }
+  .term__d b { color:var(--fg); font-weight:600; }
+  .alpha-nav { display:flex; flex-wrap:wrap; gap:8px; }
+  .alpha-nav a { font-family:var(--mono); font-size:.72rem; letter-spacing:.1em; color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:6px 12px; transition:.3s var(--ease); }
+  .alpha-nav a:hover { color:var(--ink); background:var(--charge); border-color:var(--charge); }
+  .letter-row { padding-block:clamp(26px,3vw,40px); }
+  .letter { font-family:var(--display); font-size:clamp(2.4rem,5vw,4rem); color:var(--copper); line-height:1; padding-left:var(--gut); }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap masthead__bar">
+    <a class="brand" href="index.html" aria-label="Yenipil ana sayfa"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="3" stroke="currentColor" stroke-opacity=".3"/><path d="M4 18 L12 18 L15 8 L19 24 L22 14 L28 14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand__name">yeni<b>pil</b></span></a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="rehberler.html">Rehberler</a>
+      <a href="rehberler.html#ev">Elektrikli Araç</a>
+      <a href="sozluk.html" aria-current="page">Sözlük</a>
+      <a href="hakkinda.html">Hakkında</a>
+    </nav>
+    <div class="nav-right"><a href="index.html#bulten" class="btn btn--charge">Bültene Katıl</a><button class="burger" aria-label="Menü" aria-expanded="false"><span></span><span></span></button></div>
+  </div>
+</header>
+
+<section class="section pad-sm" style="border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="kicker reveal">Ansiklopedi</span>
+    <h1 class="display reveal" data-d="1" style="font-size:clamp(2.6rem,7vw,5.6rem);margin:16px 0 20px">Sözlük</h1>
+    <p class="lead reveal" data-d="2" style="margin-bottom:26px">Batarya dünyasının kısaltmaları korkutucu görünür. Burada hepsi tek cümlede, günlük dilde.</p>
+    <nav class="alpha-nav reveal" data-d="2" aria-label="Harfe atla">
+      <a href="#A">A</a><a href="#B">B</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#K">K</a><a href="#L">L</a><a href="#N">N</a><a href="#S">S</a><a href="#T">T</a><a href="#W">W</a>
+    </nav>
+  </div>
+</section>
+
+<!-- A -->
+<div class="letter-row section" id="A"><div class="letter reveal">A</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">Amper-saat <span class="abbr">Ah</span></div><p class="term__d">Bir bataryanın <b>yük kapasitesi</b>. 1 Ah, bir saat boyunca 1 amper verebilme demektir. mAh ise onun binde biri. Enerjiyi değil, yük miktarını ölçer.</p></div>
+  <div class="term"><div class="term__t">Anot</div><p class="term__d">Deşarj sırasında elektronların dışarı aktığı <b>negatif elektrot</b>. Lityum bataryalarda genellikle grafittir; lityum iyonlarını geçici olarak barındırır.</p></div>
+  <div class="term"><div class="term__t">AC / DC şarj</div><p class="term__d"><b>AC</b> (alternatif akım) şarj yavaştır ve dönüşümü araç yapar; <b>DC</b> (doğru akım) hızlı şarj akımı doğrudan bataryaya basar, bu yüzden çok daha hızlıdır.</p></div>
+</div>
+
+<!-- B -->
+<div class="letter-row section" id="B"><div class="letter reveal">B</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">BMS <span class="abbr">Batarya Yönetimi</span></div><p class="term__d">Paketin <b>beyni</b>. Her hücrenin gerilimini ve sıcaklığını izler, dengeler, aşırı şarj/deşarjı engeller ve şarj yüzdesini tahmin eder.</p></div>
+  <div class="term"><div class="term__t">Balanslama</div><p class="term__d">Bir paketteki hücrelerin şarj seviyelerini <b>eşitleme</b> işlemi. En zayıf hücre paketin sınırını belirlediği için kritik öneme sahiptir.</p></div>
+</div>
+
+<!-- C -->
+<div class="letter-row section" id="C"><div class="letter reveal">C</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">C-oranı <span class="abbr">C-rate</span></div><p class="term__d">Bataryanın kapasitesine göre <b>şarj/deşarj hızı</b>. 1C, bataryayı bir saatte boşaltan akımdır; 2C yarım saatte, 0,5C iki saatte. Yüksek C-oranı daha çok ısı demektir.</p></div>
+  <div class="term"><div class="term__t">Çevrim ömrü</div><p class="term__d">Kapasite belirli bir eşiğin (genelde %80) altına düşene kadar bataryanın dayanabildiği <b>tam şarj-deşarj sayısı</b>.</p></div>
+  <div class="term"><div class="term__t">Katot</div><p class="term__d">Deşarjda elektronların girdiği <b>pozitif elektrot</b>. Kimyasını buradaki malzeme (NMC, LFP…) belirler; bataryanın karakteri çoğunlukla katottur.</p></div>
+</div>
+
+<!-- D -->
+<div class="letter-row section" id="D"><div class="letter reveal">D</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">DoD <span class="abbr">Deşarj Derinliği</span></div><p class="term__d">Bataryanın ne kadarının boşaltıldığı. %100 DoD tam boşalma; sığ çevrimler (düşük DoD) <b>ömrü uzatır</b>.</p></div>
+  <div class="term"><div class="term__t">Dendrit</div><p class="term__d">Hücre içinde oluşabilen iğnemsi lityum birikintileri. Ayırıcıyı delip <b>kısa devreye</b> yol açabildiği için tehlikelidir; katı hâl bataryaların çözmeye çalıştığı sorunlardan biri.</p></div>
+</div>
+
+<!-- E -->
+<div class="letter-row section" id="E"><div class="letter reveal">E</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">Enerji yoğunluğu <span class="abbr">Wh/kg</span></div><p class="term__d">Birim ağırlık başına saklanan enerji. Yüksek yoğunluk, <b>aynı menzil için daha hafif</b> paket demektir; EV’lerde en çok yarışılan ölçü.</p></div>
+  <div class="term"><div class="term__t">Elektrolit</div><p class="term__d">İyonların anot ile katot arasında <b>yüzdüğü ortam</b>. Sıvı, jel veya katı olabilir; yanıcılığı güvenliğin merkezindeki konudur.</p></div>
+</div>
+
+<!-- K -->
+<div class="letter-row section" id="K"><div class="letter reveal">K</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">kWh <span class="abbr">Kilovat-saat</span></div><p class="term__d">Gerçek <b>enerji</b> birimi. Bir EV’nin “deposu” kWh ile ölçülür. 60 kWh’lik bir paket, kabaca 60 birim enerji saklar; menzilin asıl belirleyicisi budur.</p></div>
+  <div class="term"><div class="term__t">kW <span class="abbr">Güç</span></div><p class="term__d">Enerjinin <b>ne kadar hızlı</b> aktığı. Şarj gücü (kW) ne kadar yüksekse o kadar hızlı dolar; motor gücü (kW) ne kadar yüksekse o kadar hızlanır.</p></div>
+</div>
+
+<!-- L -->
+<div class="letter-row section" id="L"><div class="letter reveal">L</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">LFP <span class="abbr">LiFePO₄</span></div><p class="term__d">Lityum demir fosfat. <b>Daha güvenli ve uzun ömürlü</b>, kobaltsız; karşılığında biraz daha düşük enerji yoğunluğu. Ev depolama ve giriş EV’lerde yükselen standart.</p></div>
+  <div class="term"><div class="term__t">LTO <span class="abbr">Lityum Titanat</span></div><p class="term__d">Anotu titanat olan, <b>olağanüstü uzun ömürlü ve hızlı şarj olan</b> ama düşük yoğunluklu kimya. Ağır sanayi, raylı sistem ve aşırı soğukta kullanılır.</p></div>
+</div>
+
+<!-- N -->
+<div class="letter-row section" id="N"><div class="letter reveal">N</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">NMC <span class="abbr">Ni-Mn-Co</span></div><p class="term__d">Nikel-mangan-kobalt katotlu Li-ion. <b>Yüksek enerji yoğunluğu</b> sunar; uzun menzilli EV’lerin yaygın tercihi. Oranları (örn. 811) performansı belirler.</p></div>
+  <div class="term"><div class="term__t">Nominal gerilim</div><p class="term__d">Bir hücrenin <b>ortalama çalışma voltajı</b>. Li-ion için ~3,7 V, LFP için ~3,2 V. Paketler bu hücreleri seri bağlayarak yüksek gerilime ulaşır.</p></div>
+</div>
+
+<!-- S -->
+<div class="letter-row section" id="S"><div class="letter reveal">S</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">SoC <span class="abbr">Şarj Durumu</span></div><p class="term__d">Bataryanın o anki <b>doluluk yüzdesi</b>. Telefonundaki “%73” tam olarak budur — ve aslında bir ölçüm değil, tahmindir.</p></div>
+  <div class="term"><div class="term__t">SoH <span class="abbr">Sağlık Durumu</span></div><p class="term__d">Bugünkü kapasitenin ilk günkü kapasiteye <b>oranı</b>. İkinci el EV’de en kritik sayı; %90 SoH, ömrün onda birinin harcandığını gösterir.</p></div>
+  <div class="term"><div class="term__t">SEI katmanı</div><p class="term__d">İlk şarjlarda anot yüzeyinde oluşan <b>koruyucu ince film</b>. Bir miktar lityumu kalıcı hapseder (baştaki küçük kapasite kaybının sebebi) ama bataryayı stabil tutar.</p></div>
+  <div class="term"><div class="term__t">Separatör (Ayırıcı)</div><p class="term__d">Anot ile katodu <b>fiziksel olarak ayıran</b>, ama iyonların geçmesine izin veren gözenekli zar. Kısa devreyi önleyen ince ama kritik katman.</p></div>
+</div>
+
+<!-- T -->
+<div class="letter-row section" id="T"><div class="letter reveal">T</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">Termal kaçış <span class="abbr">Thermal Runaway</span></div><p class="term__d">Bir hücrenin ısınıp <b>kendi kendini besleyen</b> bir reaksiyona girmesi. Komşu hücreleri tetikleyebilir; paket tasarımı bunu yavaşlatmak üzerine kuruludur.</p></div>
+  <div class="term"><div class="term__t">Tüketim <span class="abbr">kWh/100km</span></div><p class="term__d">Bir EV’nin 100 km’de harcadığı enerji. Yakıtın “litre/100km” karşılığı; <b>verimliliğin</b> en dürüst ölçüsü.</p></div>
+</div>
+
+<!-- W -->
+<div class="letter-row section" id="W"><div class="letter reveal">W</div></div>
+<div class="glossary reveal">
+  <div class="term"><div class="term__t">WLTP</div><p class="term__d">Avrupa’nın <b>standart menzil testi</b>. Gerçek dünyadan iyimser olma eğilimindedir; otobanda ve kışın gerçek menzil genelde bunun altındadır.</p></div>
+  <div class="term"><div class="term__t">Wh <span class="abbr">Vat-saat</span></div><p class="term__d">Temel enerji birimi. <b>Ah × Volt = Wh.</b> Powerbank’leri karşılaştırmanın ve uçak kurallarını anlamanın doğru yolu mAh değil, Wh’tır.</p></div>
+</div>
+
+<section class="section ctx-paper pad-sm" style="margin-top:0">
+  <div class="wrap" style="text-align:center">
+    <p class="dim" style="font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase">Eksik bir terim mi var?</p>
+    <a href="index.html#bulten" class="btn" style="margin-top:16px">Öner / bültene katıl <span class="arr">→</span></a>
+  </div>
+</section>
+
+<footer class="foot ctx-ink">
+  <div class="wrap foot__grid">
+    <div class="foot__brand"><a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="3" stroke="currentColor" stroke-opacity=".3"/><path d="M4 18 L12 18 L15 8 L19 24 L22 14 L28 14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand__name">yeni<b>pil</b></span></a><p class="foot__mini">Enerji depolamayı dürüstçe anlatan bağımsız yayın. Üretici değil, okur için yazıyoruz.</p></div>
+    <div><h4>Bölümler</h4><ul><li><a href="rehberler.html#kimya">Kimyalar</a></li><li><a href="rehberler.html#ev">Elektrikli Araç</a></li><li><a href="rehberler.html#depolama">Ev & Güneş</a></li><li><a href="rehberler.html#tasinabilir">Taşınabilir Güç</a></li></ul></div>
+    <div><h4>Yayın</h4><ul><li><a href="hakkinda.html">Hakkında</a></li><li><a href="hakkinda.html#yontem">Yöntem</a></li><li><a href="sozluk.html">Sözlük</a></li><li><a href="index.html#bulten">Bülten</a></li></ul></div>
+    <div><h4>Takip</h4><ul><li><a href="#">RSS</a></li><li><a href="#">YouTube</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">İletişim</a></li></ul></div>
+  </div>
+  <div class="wrap foot__bottom"><span>© 2026 Yenipil</span><span>yenipil.com — enerji depolamanın dergisi</span></div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
